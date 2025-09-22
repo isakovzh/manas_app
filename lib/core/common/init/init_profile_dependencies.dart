@@ -24,11 +24,10 @@ Future<void> initProfileDependencies() async {
     
   }
 
-  // ❗ Используй одно и то же имя бокса ВЕЗДЕ:
   final box = await Hive.openBox<UserProfileDetailsModel>('profileBox');
   
 
-  // ✅ УБЕРИ очистку, чтобы не терять данные:
+
   // if (await Hive.boxExists('profileBox')) {
   //   var box = await Hive.openBox<UserProfileDetailsModel>('profileBox');
   //   await box.clear();

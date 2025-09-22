@@ -60,8 +60,8 @@ Future<void> initDependencies() async {
   );
   sl.registerLazySingleton(() => Supabase.instance.client);
 
-  // Инициализация зависимостей каждой feature
+ 
   await initAuthDependencies();
-  await initProfileDependencies(); // подключим позже
-  await initLessonDependencies(); // ✅ lessons
+  await initProfileDependencies(); 
+  await initLessonDependencies(); 
 }

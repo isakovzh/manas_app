@@ -4,9 +4,9 @@ import 'package:hive/hive.dart';
 abstract interface class ProfileLocalDataSource {
   Future<void> updateProfileDetails(UserProfileDetailsModel model);
   Future<UserProfileDetailsModel?> getProfileDetails(
-      String userId); // <-- обновлённый метод
-  Future<void> clearProfileDetails(String userId); // <-- обновлённый
-  Future<void> saveProfile(UserProfileDetailsModel model); // <-- новый
+      String userId); 
+  Future<void> clearProfileDetails(String userId); 
+  Future<void> saveProfile(UserProfileDetailsModel model)
 }
 
 class ProfileLocalDataSourceImpl implements ProfileLocalDataSource {
@@ -16,7 +16,7 @@ class ProfileLocalDataSourceImpl implements ProfileLocalDataSource {
 
   @override
   Future<void> updateProfileDetails(UserProfileDetailsModel model) async {
-    await _box.put(model.userId, model); // userId как ключ
+    await _box.put(model.userId, model); 
   }
 
   @override

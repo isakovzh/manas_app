@@ -177,7 +177,6 @@ class HomePage extends StatelessWidget {
                                                           lesson: lesson),
                                                 ),
                                               ).then((_) {
-                                                // 🔥 Когда возвращаемся обратно после квиза — обновляем профиль
                                                 context.read<ProfileBloc>().add(
                                                     const GetProfileDetailsEvent());
                                               });
@@ -196,7 +195,6 @@ class HomePage extends StatelessWidget {
                                                   ),
                                                 ),
                                               ).then((_) {
-                                                // 🔥 Когда возвращаемся обратно после квиза — обновляем профиль
                                                 context.read<ProfileBloc>().add(
                                                     const GetProfileDetailsEvent());
                                               });

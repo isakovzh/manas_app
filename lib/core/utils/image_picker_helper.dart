@@ -9,7 +9,7 @@ class ImagePickerHelper {
     return image?.path;
   }
 
-  /// (Опционально) — Открывает камеру
+ 
   static Future<String?> pickFromCamera() async {
     final XFile? image = await _picker.pickImage(source: ImageSource.camera);
     return image?.path;
