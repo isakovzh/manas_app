@@ -4,9 +4,9 @@ import 'package:hive/hive.dart';
 abstract interface class ProfileLocalDataSource {
   Future<void> updateProfileDetails(UserProfileDetailsModel model);
   Future<UserProfileDetailsModel?> getProfileDetails(
-      String userId); 
-  Future<void> clearProfileDetails(String userId); 
-  Future<void> saveProfile(UserProfileDetailsModel model)
+      String userId);
+  Future<void> clearProfileDetails(String userId);
+  Future<void> saveProfile(UserProfileDetailsModel model); 
 }
 
 class ProfileLocalDataSourceImpl implements ProfileLocalDataSource {

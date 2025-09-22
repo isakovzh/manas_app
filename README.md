@@ -1,52 +1,66 @@
-Developer & User Documentation
-1. Project Overview
-The Kyrgyz Educational App is a mobile application built using Flutter and Clean Architecture principles. 
-It is designed to help users explore and learn the epic of Manas through interactive lessons, quizzes, and character-based games.
+# Flutter Project - Инструкция по запуску
 
-2. Technologies Used
+## 1. Установка зависимостей
+Открой терминал и выполни команду:
+```
+flutter pub get
+```
 
-- Flutter (Dart): UI and logic
-- BLoC: State management
-- Hive: Local storage for offline use
-- Supabase: Authentication
-- JSON: Content storage for lessons and quizzes
-- Figma: UI/UX design
+## 2. Запуск на Android
+1. Установи Android Studio или Android SDK.  
+2. Подключи устройство или запусти эмулятор:  
+```
+flutter devices
+```  
+3. Запусти приложение:  
+```
+flutter run
+```
 
-3. Folder Structure
+## 3. Запуск на iOS
+1. Установи Xcode и настрой симулятор.  
+2. Перейди в папку ios и установи зависимости:  
+```
+cd ios
+pod install
+cd ..
+```  
+3. Запусти на iOS-симуляторе:  
+```
+flutter run
+```  
+⚠ Для запуска на реальном устройстве нужен Apple Developer Account и настройка подписей в Xcode.
 
-- lib/
-  - core/: Common styles, widgets, utils
-  - feature/: Modules like auth, profile, lesson, quiz
-    - data/: Models, datasources, repositories
-    - domain/: Entities, use cases, repository interfaces
-    - presentation/: UI, bloc, pages, widgets
+## 4. Проверка работы
+После запуска появится главный экран приложения.  
+Используй `hot reload (r)` или `hot restart (R)` для быстрой разработки.
 
-4. Setup Instructions (Developer)
+## 5. Сборка приложения
+**Android (APK / AppBundle):**
+```
+flutter build apk --release
+flutter build appbundle --release
+```
 
-1. Clone the repository:
-   git clone https://github.com/isakovzh/flutter_auth_bloc_supabase.git
+**iOS:**
+```
+flutter build ios --release
+```
+(Проект откроется в Xcode для сборки `.ipa`).
 
-2. Navigate to the project directory:
-   cd flutter_auth_bloc_supabase
+## 6. Полезные команды
+- Проверить устройства:  
+```
+flutter devices
+```
 
-3. Install dependencies:
-   flutter pub get
+- Проверить наличие проблем:  
+```
+flutter doctor
+```
 
-4. Run the project:
-   flutter run
-
-5. User Guide
-
-- Log in or sign up using email/password
-- Choose a lesson to study
-- Tap “Open” to read the text 
-- Complete the quiz after reading to earn XP and level up
-- Go to Profile to see your stats, achievements, and change avatar
-- Try to guess characters by reading clues in the character section
-
-6. Notes
-
-- App supports offline data via Hive (except login)
-- All lessons and quizzes are stored in local JSON files
-- Localization for English and Kyrgyz is implemented
-
+- Очистить кеш:  
+```
+flutter clean
+flutter pub get
+```
